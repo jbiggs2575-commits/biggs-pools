@@ -21,5 +21,7 @@ body {
 
 html {
   scroll-behavior: smooth;
+  /* scrollbar-thumb-sky-700; */
+  /* scrollbar-track-sky-100; */
   scroll-padding-top: 5rem;
 }
