@@ -1,6 +1,11 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export default function Navbar() {
+  const pathname = usePathname();
+
   return (
     <header className="sticky top-0 z-20 border-b border-slate-200/80 bg-white/95 backdrop-blur">
       <nav
@@ -11,6 +16,7 @@ export default function Navbar() {
           className="flex items-center gap-3"
           href="/"
           aria-label="Biggs Pools home"
+          aria-current={pathname === "/" ? "page" : undefined}
         >
           <svg
             aria-hidden="true"
@@ -47,18 +53,45 @@ export default function Navbar() {
             BIGGS <span className="text-teal-800">POOLS</span>
           </span>
         </Link>
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-3 text-xs font-medium text-slate-700 sm:gap-x-7 sm:text-sm">
-          <Link className="transition hover:text-teal-700" href="/services">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-xs font-medium text-slate-700 sm:gap-x-4 sm:text-sm">
+          <Link
+            aria-current={pathname === "/services" ? "page" : undefined}
+            className={`rounded-full px-3 py-2 transition hover:text-teal-800 ${
+              pathname === "/services"
+                ? "bg-teal-50 text-teal-900 ring-1 ring-teal-200"
+                : ""
+            }`}
+            href="/services"
+          >
             Services
           </Link>
-          <Link className="transition hover:text-teal-700" href="/our-work">
+          <Link
+            aria-current={pathname === "/our-work" ? "page" : undefined}
+            className={`rounded-full px-3 py-2 transition hover:text-teal-800 ${
+              pathname === "/our-work"
+                ? "bg-teal-50 text-teal-900 ring-1 ring-teal-200"
+                : ""
+            }`}
+            href="/our-work"
+          >
             Our work
           </Link>
-          <Link className="transition hover:text-teal-700" href="/about">
+          <Link
+            aria-current={pathname === "/about" ? "page" : undefined}
+            className={`rounded-full px-3 py-2 transition hover:text-teal-800 ${
+              pathname === "/about"
+                ? "bg-teal-50 text-teal-900 ring-1 ring-teal-200"
+                : ""
+            }`}
+            href="/about"
+          >
             About
           </Link>
           <Link
-            className="rounded-full bg-teal-800 px-4 py-2.5 text-white transition hover:bg-teal-700 sm:px-5"
+            aria-current={pathname === "/contact" ? "page" : undefined}
+            className={`rounded-full bg-teal-800 px-4 py-2.5 text-white transition hover:bg-teal-700 sm:px-5 ${
+              pathname === "/contact" ? "ring-2 ring-teal-300 ring-offset-2" : ""
+            }`}
             href="/contact"
           >
             Contact

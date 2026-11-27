@@ -87,9 +87,6 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="bg-[#102d35] px-6 py-8 text-center text-sm text-slate-300">
-        <p>Biggs Pools</p>
-      </footer>
     </>
   );
 }
