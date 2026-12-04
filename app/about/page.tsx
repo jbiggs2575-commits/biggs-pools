@@ -6,8 +6,8 @@ export default function AboutPage() {
     <>
       <Navbar />
       <main className="mx-auto w-full max-w-5xl flex-1 px-6">
-        <section className="mx-auto max-w-3xl py-20 sm:py-28" id="about">
-      <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
+        <section className="mx-auto max-w-3xl py-20 text-center sm:py-28" id="about">
+      <p className="text-sm font-bold uppercase tracking-[0.2em] text-blue-700">
         About Biggs Pools
       </p>
       <h1 className="mt-4 text-4xl font-semibold tracking-tight text-slate-900 sm:text-6xl">
@@ -25,7 +25,7 @@ export default function AboutPage() {
         feels like your own.
       </p>
       <Link
-        className="mt-8 inline-flex rounded-full bg-teal-800 px-6 py-3 font-semibold text-white transition hover:bg-teal-700"
+        className="mt-8 inline-flex rounded-full bg-blue-800 px-6 py-3 font-semibold text-white transition hover:bg-blue-700"
         href="/contact"
       >
         Start a conversation

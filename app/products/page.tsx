@@ -31,15 +31,15 @@ export default function ProductsPage() {
     <>
       <Navbar />
       <main className="flex-1">
-        <section className="bg-[#e7f2ef]">
-          <div className="mx-auto max-w-7xl px-6 py-16 sm:px-10 sm:py-20 lg:px-16">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
+        <section className="bg-[#e0f2fe]">
+          <div className="mx-auto max-w-7xl px-6 py-16 text-center sm:px-10 sm:py-20 lg:px-16">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-blue-700">
               Biggs Pools · Product selections
             </p>
-            <h1 className="mt-4 max-w-3xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-6xl">
+            <h1 className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-6xl">
               Find the right fit for your backyard.
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
+            <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600">
               Browse our pool, hot tub, and liner options. Selections can change,
               so get in touch for current products and details.
             </p>
@@ -52,7 +52,7 @@ export default function ProductsPage() {
         >
           {products.map((product) => (
             <article
-              className="overflow-hidden border-b border-slate-200 pb-7"
+              className="overflow-hidden border-b border-slate-200 pb-7 text-center"
               key={product.name}
             >
               {product.image ? (
@@ -68,9 +68,9 @@ export default function ProductsPage() {
               ) : (
                 <div
                   aria-hidden="true"
-                  className="flex aspect-[4/3] items-center justify-center rounded-lg bg-[#d5e7e2]"
+                  className="flex aspect-[4/3] items-center justify-center rounded-lg bg-[#dbeafe]"
                 >
-                  <span className="text-sm font-bold uppercase tracking-[0.2em] text-teal-900">
+                  <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-900">
                     Relax at home
                   </span>
                 </div>
@@ -82,7 +82,7 @@ export default function ProductsPage() {
                 {product.description}
               </p>
               <Link
-                className="mt-5 inline-flex font-semibold text-teal-800 underline decoration-teal-300 underline-offset-4 hover:text-teal-600"
+                className="mt-5 inline-flex font-semibold text-blue-800 underline decoration-blue-300 underline-offset-4 hover:text-blue-600"
                 href="/contact"
               >
                 Ask about {product.name.toLowerCase()}

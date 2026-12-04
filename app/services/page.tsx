@@ -24,14 +24,14 @@ export default function ServicesPage() {
     <>
       <Navbar />
       <main className="mx-auto w-full max-w-7xl flex-1 px-6 py-20 sm:px-10 sm:py-28 lg:px-16">
-        <section className="max-w-3xl">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
+        <section className="mx-auto max-w-3xl text-center">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-blue-700">
             Find your kind of water
           </p>
           <h1 className="mt-4 text-4xl font-semibold tracking-tight text-slate-900 sm:text-6xl">
             Your backyard, your way.
           </h1>
-          <p className="mt-6 text-lg leading-8 text-slate-600">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600">
             Whether you picture a pool for summer afternoons or a hot tub for
             quiet evenings, start with the way you want to feel at home.
           </p>
@@ -43,7 +43,7 @@ export default function ServicesPage() {
         >
           {services.map((service) => (
             <article
-              className="rounded-3xl border border-slate-200 bg-white p-8"
+              className="rounded-3xl border border-slate-200 bg-white p-8 text-center"
               key={service.title}
             >
               <h2 className="text-2xl font-semibold text-slate-900">
@@ -57,7 +57,7 @@ export default function ServicesPage() {
         </section>
 
         <Link
-          className="mt-12 inline-flex rounded-full bg-teal-800 px-6 py-3 font-semibold text-white transition hover:bg-teal-700"
+          className="mx-auto mt-12 flex w-fit rounded-full bg-blue-800 px-6 py-3 font-semibold text-white transition hover:bg-blue-700"
           href="/contact"
         >
           Talk with us

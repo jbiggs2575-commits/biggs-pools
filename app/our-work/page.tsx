@@ -86,18 +86,18 @@ export default function OurWorkPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1 bg-[#102d35] px-6 py-20 text-white sm:px-10 sm:py-28 lg:px-16">
+      <main className="flex-1 bg-[#102a43] px-6 py-20 text-white sm:px-10 sm:py-28 lg:px-16">
         <div className="mx-auto max-w-7xl">
-          <section className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <section className="mx-auto max-w-3xl text-center">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-300">
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-300">
                 Biggs Pools projects
               </p>
               <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-6xl">
                 See the difference.
               </h1>
             </div>
-            <p className="max-w-md leading-7 text-slate-300">
+            <p className="mx-auto mt-5 max-w-md leading-7 text-slate-300">
               Browse pool projects from before the work began to the finished
               result.
             </p>
@@ -109,7 +109,7 @@ export default function OurWorkPage() {
           >
             {beforeAndAfterProjects.map((project) => (
               <article
-                className="overflow-hidden rounded-3xl bg-white/10 p-4 sm:p-5"
+                className="overflow-hidden rounded-3xl bg-white/10 p-4 text-center sm:p-5"
                 key={project.title}
               >
                 <h2 className="mb-4 text-xl font-semibold">{project.title}</h2>
@@ -125,7 +125,7 @@ export default function OurWorkPage() {
                           className="object-cover"
                         />
                       </div>
-                      <figcaption className="mt-2 text-sm font-semibold text-teal-200">
+                      <figcaption className="mt-2 text-sm font-semibold text-sky-200">
                         {index === 0 ? "Before" : "After"}
                       </figcaption>
                     </figure>
@@ -136,7 +136,7 @@ export default function OurWorkPage() {
           </section>
 
           <section className="mt-20">
-            <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h2 className="text-center text-3xl font-semibold tracking-tight sm:text-4xl">
               More pool projects
             </h2>
             <div
@@ -160,9 +160,9 @@ export default function OurWorkPage() {
             </div>
           </section>
 
-          <div className="mt-12">
+          <div className="mt-12 text-center">
             <Link
-              className="inline-flex rounded-full bg-white px-6 py-3 font-semibold text-teal-900 transition hover:bg-teal-100"
+              className="inline-flex rounded-full bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-100"
               href="/contact"
             >
               Start a conversation
