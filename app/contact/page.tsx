@@ -17,12 +17,20 @@ export default function ContactPage() {
             Have a pool, hot tub, or outdoor living idea in mind? Get in touch
             with Biggs Pools to start a conversation.
           </p>
-          <a
-            className="mt-9 inline-flex rounded-full bg-teal-800 px-6 py-3 font-semibold text-white transition hover:bg-teal-700"
-            href="tel:7654806924"
-          >
-            Call 765-480-6924
-          </a>
+          <div className="mt-9 flex flex-wrap justify-center gap-3">
+            <a
+              className="inline-flex rounded-full bg-teal-800 px-6 py-3 font-semibold text-white transition hover:bg-teal-700"
+              href="tel:7654806924"
+            >
+              Call 765-480-6924
+            </a>
+            <a
+              className="inline-flex rounded-full border border-teal-800 px-6 py-3 font-semibold text-teal-800 transition hover:bg-teal-800 hover:text-white"
+              href="mailto:jbiggs2575@gmail.com"
+            >
+              Email jbiggs2575@gmail.com
+            </a>
+          </div>
           <p className="mt-6 text-slate-600">
             Serving Kokomo, Indiana and surrounding areas.
           </p>
