@@ -66,6 +66,17 @@ export default function Navbar() {
             Services
           </Link>
           <Link
+            aria-current={pathname === "/products" ? "page" : undefined}
+            className={`rounded-full px-3 py-2 transition hover:text-teal-800 ${
+              pathname === "/products"
+                ? "bg-teal-50 text-teal-900 ring-1 ring-teal-200"
+                : ""
+            }`}
+            href="/products"
+          >
+            Products
+          </Link>
+          <Link
             aria-current={pathname === "/our-work" ? "page" : undefined}
             className={`rounded-full px-3 py-2 transition hover:text-teal-800 ${
               pathname === "/our-work"
