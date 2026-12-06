@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const siteLinks = [
   { href: "/services", label: "Services" },
@@ -12,9 +13,13 @@ export default function Footer() {
     <footer className="bg-[#102a43] px-6 py-10 text-slate-200 sm:px-10 lg:px-16">
       <div className="mx-auto grid max-w-7xl justify-items-center gap-10 text-center sm:grid-cols-2 lg:grid-cols-3">
         <section className="flex flex-col items-center">
-          <h2 className="text-lg font-bold tracking-wide text-white">
-            BIGGS <span className="text-sky-300">POOLS</span>
-          </h2>
+          <Image
+            alt="Biggs Pools & Spas logo"
+            className="size-32 object-contain"
+            height={256}
+            src="/Pool%20Pics/biggslogo1.jpeg"
+            width={256}
+          />
           <p className="mt-3 max-w-xs text-sm leading-6 text-slate-300">
             Pool and hot tub projects serving Kokomo, Indiana and surrounding
             areas.

@@ -11,6 +11,14 @@ export default function Home() {
         <section className="bg-sky-50">
           <div className="mx-auto grid min-h-[650px] max-w-7xl items-center gap-12 px-6 py-16 sm:px-10 lg:grid-cols-[0.9fr_1.1fr] lg:px-16 lg:py-20">
             <div className="mx-auto max-w-xl text-center">
+              {/* <Image
+                alt="Biggs Pools & Spas logo"
+                className="mx-auto mb-2 size-28 object-contain"
+                height={256}
+                loading="eager"
+                src="/Pool%20Pics/biggslogo1.jpeg"
+                width={256}
+              /> */}
               <p className="mb-6 text-sm font-bold uppercase tracking-[0.22em] text-blue-700">
                 Biggs Pools · Pool &amp; spa living
               </p>

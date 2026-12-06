@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -22,37 +23,15 @@ export default function Navbar() {
             aria-label="Biggs Pools home"
             aria-current={pathname === "/" ? "page" : undefined}
           >
-            <svg
+            <Image
+              alt=""
               aria-hidden="true"
-              className="size-11 shrink-0"
-              fill="none"
-              viewBox="0 0 48 48"
-            >
-              <circle cx="24" cy="24" r="23" fill="#1d4ed8" />
-              <text
-                x="24"
-                y="30"
-                fill="white"
-                fontFamily="Arial, Helvetica, sans-serif"
-                fontSize="23"
-                fontWeight="700"
-                textAnchor="middle"
-              >
-                B
-              </text>
-              <path
-                d="M9 35c3-3 6 3 9 0s6 3 9 0 6 3 9 0 4 1 4 1"
-                stroke="#bfdbfe"
-                strokeLinecap="round"
-                strokeWidth="2"
-              />
-              <path
-                d="M11 39c3-3 5 2 8 0s5 2 8 0 5 2 8 0 3 1 3 1"
-                stroke="#7dd3fc"
-                strokeLinecap="round"
-                strokeWidth="1.5"
-              />
-            </svg>
+              className="size-14 shrink-0 object-contain"
+              height={128}
+              loading="eager"
+              src="/Pool%20Pics/biggslogo1.jpeg"
+              width={128}
+            />
             <span className="text-base font-bold tracking-wide text-slate-900">
               BIGGS <span className="text-blue-800">POOLS</span>
             </span>

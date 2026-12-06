@@ -16,9 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Biggs Pools | Pool & Hot Tub Living Kokomo Indiana",
   description:
-    "Find inspiration for swimming pools, hot tubs, and outdoor living with Biggs Pools. Serving Kokomo, Indiana and surrounding areas, we specialize in creating beautiful backyard spaces for relaxation and enjoyment.765-480-6924",
+    "Find inspiration for swimming pools, hot tubs, and outdoor living with Biggs Pools. Serving Kokomo, Indianpolis Indiana and surrounding areas, we specialize in creating beautiful backyard spaces for relaxation and enjoyment.765-480-6924",
   icons: {
-    icon: "/Pool%20Pics/pool.jpg",
+    icon: "/Pool%20Pics/biggslogo1.jpeg",
   },
 };
 
