@@ -5,6 +5,9 @@ import Navbar from "../navbar";
 const products = [
   {
     name: "Swimming pools",
+    id: null,
+    brand: null,
+    dealerLabel: null,
     description:
       "Explore pool options for turning your backyard into a place to swim, play, and unwind.",
     image: "/Pool%20Pics/newPool1.jpg",
@@ -12,13 +15,19 @@ const products = [
   },
   {
     name: "Hot tubs",
+    id: "royal-spas",
+    brand: "Royal Spas",
+    dealerLabel: "Authorized Royal Spas dealer",
     description:
-      "Find a hot tub that fits the way you want to relax at home. Ask us about current options.",
+      "Explore Royal Spas hot tubs with local guidance from Biggs Pools. Ask us for the current lineup, available options, and pricing.",
     image: null,
     imageAlt: "",
   },
   {
     name: "Pool liners",
+    id: null,
+    brand: null,
+    dealerLabel: null,
     description:
       "Refresh your pool with a liner selection suited to your pool and personal style.",
     image: "/Pool%20Pics/newLiner1.jpg",
@@ -53,6 +62,7 @@ export default function ProductsPage() {
           {products.map((product) => (
             <article
               className="overflow-hidden border-b border-slate-200 pb-7 text-center"
+              id={product.id ?? undefined}
               key={product.name}
             >
               {product.image ? (
@@ -70,14 +80,26 @@ export default function ProductsPage() {
                   aria-hidden="true"
                   className="flex aspect-[4/3] items-center justify-center rounded-lg bg-[#dbeafe]"
                 >
-                  <span className="text-sm font-bold uppercase tracking-[0.2em] text-blue-900">
-                    Relax at home
-                  </span>
+                  <div>
+                    <p className="text-3xl font-semibold text-blue-950">
+                      {product.brand ?? "Relax at home"}
+                    </p>
+                    {product.brand && (
+                      <p className="mt-2 text-sm font-bold uppercase tracking-[0.15em] text-blue-800">
+                        Available at Biggs Pools
+                      </p>
+                    )}
+                  </div>
                 </div>
               )}
               <h2 className="mt-6 text-2xl font-semibold text-slate-900">
                 {product.name}
               </h2>
+              {product.dealerLabel && (
+                <p className="mt-2 text-sm font-bold text-blue-800">
+                  {product.dealerLabel}
+                </p>
+              )}
               <p className="mt-3 min-h-14 leading-7 text-slate-600">
                 {product.description}
               </p>
@@ -85,7 +107,7 @@ export default function ProductsPage() {
                 className="mt-5 inline-flex font-semibold text-blue-800 underline decoration-blue-300 underline-offset-4 hover:text-blue-600"
                 href="/contact"
               >
-                Ask about {product.name.toLowerCase()}
+                {product.brand ? "Ask about Royal Spas" : `Ask about ${product.name.toLowerCase()}`}
               </Link>
             </article>
           ))}

@@ -14,8 +14,9 @@ export default function ContactPage() {
             Ready to make a splash?
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-600">
-            Have a pool, hot tub, or outdoor living idea in mind? Get in touch
-            with Biggs Pools to start a conversation.
+            Have a pool or outdoor living idea in mind, or want to ask about
+            Royal Spas hot tubs? Get in touch with Biggs Pools to start a
+            conversation.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <a

@@ -15,9 +15,9 @@ export default function AboutPage() {
       </h1>
       <p className="mt-8 text-lg leading-8 text-slate-600">
         Biggs Pools is all about making room for more moments at home. Whether
-        you imagine swimming pool days with family and friends or a hot tub for
-        a quieter kind of evening, the possibilities start with what feels
-        right for you.
+        you imagine swimming pool days with family and friends or relaxing in a
+        Royal Spas hot tub, the possibilities start with what feels right for
+        you.
       </p>
       <p className="mt-5 text-lg leading-8 text-slate-600">
         Every home and backyard is different. Explore ideas, consider how you

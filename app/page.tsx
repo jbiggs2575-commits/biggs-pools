@@ -26,8 +26,8 @@ export default function Home() {
                 Make room for a little more blue.
               </h1>
               <p className="mx-auto mt-6 max-w-lg text-lg leading-8 text-slate-600">
-                From refreshing swims to slow evenings in the hot tub, make
-                your backyard a place you can enjoy every day.
+                From refreshing swims to slow evenings in a Royal Spas hot tub,
+                make your backyard a place you can enjoy every day.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-4">
                 <Link

@@ -10,7 +10,7 @@ const services = [
   {
     title: "Hot tubs",
     description:
-      "Bring a little everyday relaxation to your backyard with a space made for slowing down.",
+      "Explore Royal Spas hot tubs with Biggs Pools, an authorized dealer. Ask us about the current lineup and options for your space.",
   },
   {
     title: "Outdoor living",
@@ -52,6 +52,14 @@ export default function ServicesPage() {
               <p className="mt-4 leading-7 text-slate-600">
                 {service.description}
               </p>
+              {service.title === "Hot tubs" && (
+                <Link
+                  className="mt-5 inline-flex font-semibold text-blue-800 underline decoration-blue-300 underline-offset-4 hover:text-blue-600"
+                  href="/products#royal-spas"
+                >
+                  Browse Royal Spas
+                </Link>
+              )}
             </article>
           ))}
         </section>

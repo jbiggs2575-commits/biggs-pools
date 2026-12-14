@@ -21,8 +21,8 @@ export default function Footer() {
             width={256}
           />
           <p className="mt-3 max-w-xs text-sm leading-6 text-slate-300">
-            Pool and hot tub projects serving Kokomo, Indiana and surrounding
-            areas.
+            Authorized Royal Spas dealer, serving Kokomo, Indiana and
+            surrounding areas for pools and hot tubs.
           </p>
         </section>
 
