@@ -21,6 +21,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/Pool%20Pics/biggslogo1.jpeg",
   },
+  other: {
+    "google-adsense-account": "ca-pub-9010673095620975",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
